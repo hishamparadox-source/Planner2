@@ -1,16 +1,16 @@
 /* Service worker: يعمل التطبيق بلا إنترنت بعد أول زيارة. */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CORE = 'planner-core-' + VERSION;
 const RUNTIME = 'planner-runtime-' + VERSION;
 const ASSETS = [
   './',
   'index.html',
   'manifest.webmanifest',
-  'icons/favicon.svg',
-  'icons/icon-192.png',
-  'icons/icon-512.png',
-  'icons/maskable-512.png',
-  'icons/apple-touch-icon.png'
+  'favicon.svg',
+  'icon-192.png',
+  'icon-512.png',
+  'maskable-512.png',
+  'apple-touch-icon.png'
 ];
 
 self.addEventListener('install', (e) => {
